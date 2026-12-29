@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- Sets light or dark before the first paint. Hash is checked against vercel.json in scripts/perf-check.ts. -->
+    <script>
+      (() => {
+        let s;
+        try {
+          s = localStorage.getItem("theme");
+        } catch {}
+        document.documentElement.classList.toggle(
+          "dark",
+          s ? s === "dark" : matchMedia("(prefers-color-scheme: dark)").matches,
+        );
+      })();
+    </script>
+    <!-- Right after publishing, the page can arrive before its files do and stay blank. Try again, up to 5 times a minute.
+    A missing file is cached like any other, so the files are fetched afresh before reloading. -->
+    <script>
+      let retrying = false;
+      addEventListener(
+        "error",
+        (e) => {
+          if (retrying || !e.target.matches?.("script[src^='/assets/'], link[rel=stylesheet]")) return;
+          try {
+            const last = JSON.parse(sessionStorage.getItem("retry")) ?? { n: 0, t: 0 };
+            const n = Date.now() - last.t < 60000 ? last.n + 1 : 1;
+            if (n > 5) return;
+            retrying = true;
+            sessionStorage.setItem("retry", JSON.stringify({ n, t: Date.now() }));
+            setTimeout(async () => {
+              const files = document.querySelectorAll(
+                "script[src], link[rel=modulepreload], link[rel=stylesheet]",
+              );
+              await Promise.allSettled([...files].map((f) => fetch(f.src || f.href, { cache: "reload" })));
+              location.reload();
+            }, n * 1000);
+          } catch {}
+        },
+        true,
+      );
+    </script>
+    <meta name="robots" content="noindex" />
+    <title>The Linden Family</title>
+    <meta
+      name="description"
+      content="Explore the family tree: ancestors, cousins, photos, records and stories."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Linden Family Tree" />
+    <meta
+      property="og:description"
+      content="Explore the family tree: ancestors, cousins, photos, records and stories."
+    />
+    <meta property="og:image" content="https://example.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A fan-shaped family tree beside the words The Linden Family" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#f8f8f3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#171815" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="claude:search"
+      content="An interactive, sourced family tree template. Explore a fan chart of ancestors, open each person's story and sources, and browse an artifact gallery, a timeline, a map of places and a written family history. Light, paper-like design. Also: genealogy, ancestry, family history."
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

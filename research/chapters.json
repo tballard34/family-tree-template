@@ -1,0 +1,37 @@
+[
+  {
+    "id": "harbor-fog",
+    "grandparentIds": ["linden-arthur-1936"],
+    "family": "Linden · Sample Story",
+    "dates": "1871-1936",
+    "title": "Three Generations on the Portland Waterfront",
+    "picture": "00-sample-harbor-ledger",
+    "body": "Note: This is fictional sample data demonstrating how stories, footnotes, and social cards work.\n\nThomas Linden learned caulking and hull framing from his father William in Bath before moving south to Portland around 1898.[^00-sample-1900-census] A 1912 waterfront ledger lists him as lead shipwright on two coastal cargo schooners, noting that his crew worked through a week of November fog to finish before winter freeze.[^00-sample-harbor-ledger]\n\nHis son Walter stayed ashore as a marine supply clerk, where he met Astrid Lindholm four years after she landed in Boston from Gothenburg.[^00-sample-manifest] Their son Arthur spent his own career surveying those same Maine docks, keeping Thomas’s brass dividers on his desk until he retired.[^00-sample-conv]"
+  },
+  {
+    "id": "burlington-orchard",
+    "grandparentIds": ["halstead-ruth"],
+    "family": "Halstead · Sample Story",
+    "dates": "1882-1935",
+    "title": "The Apple Ledger in Burlington",
+    "body": "Note: This is fictional sample data demonstrating a story without a picture (the share card uses the fan chart instead).\n\nCaleb Fernwood kept a narrow cloth-bound notebook recording frost dates and barrel counts from his hillside orchard outside Burlington, Vermont.[^00-sample-vt-directory] In 1918 he shipped forty barrels down to Boston, where his daughter Grace later studied bookkeeping and met Henry Halstead.[^00-sample-1930-ma]\n\nEvery October the family compared the notebook’s earliest frost against the current autumn—a habit Ruth still mentions when the leaves turn.[^00-sample-conv]"
+  },
+  {
+    "id": "plaza-lanterns",
+    "grandparentIds": ["navarro-mateo-1939"],
+    "family": "Navarro · Sample Story",
+    "dates": "1877-1940",
+    "title": "Tinwork off the Santa Fe Plaza",
+    "picture": "00-sample-tinwork-clipping",
+    "body": "Note: This is fictional sample data demonstrating newspaper clippings and footnotes.\n\nRafael Navarro opened a small metalworking bench a block east of the Santa Fe plaza in 1904, repairing copper kettles and cutting pierced-tin lantern frames from salvaged oil cans.[^00-sample-tinwork-clipping] His sister Ines turned the craft into a neighborhood workshop in 1922, training younger relatives in pattern work.[^10-sample-coop-book]\n\nRafael’s son Diego grew up sweeping tin shavings after school and later taught shop classes in Santa Fe, passing a fondness for careful measuring down to Mateo.[^00-sample-1940-nm]"
+  },
+  {
+    "id": "lake-superior-winter",
+    "grandparentIds": ["marlowe-clara-1941"],
+    "family": "Marlowe · Sample Story",
+    "dates": "1879-1941",
+    "title": "Wintering in Duluth Harbor",
+    "picture": "00-sample-harbor-map",
+    "body": "Note: This is fictional sample data demonstrating map artifacts and cross-branch citations.\n\nGeorge Marlowe worked engine rooms on Lake Superior bulk freighters from April until the ice closed the canal at Duluth each December.[^00-sample-harbor-map] While he spent winters repairing boilers on the waterfront, his sister Beatrice pressed shoreline wildflowers into notebooks that became a widely cited regional guide in 1914.[^10-sample-botany-book]\n\nGeorge’s granddaughter Clara grew up listening to harbor foghorns from the hillside above the canal and carried that love of quiet reference rooms into forty years as a public librarian.[^00-sample-marlowe-obit]"
+  }
+]

@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Two small layouts instead of max-md. `phone`: panels come up from the bottom. `short`: a phone held
+   sideways, with panels at the side as on a desktop but tighter bars. isPhone() in lib/utils.ts must match. */
+@custom-variant phone {
+  @media (width < 48rem) and (height >= 500px), (width < 30rem) {
+    @slot;
+  }
+}
+@custom-variant short {
+  @media (height < 500px) and (width >= 30rem) {
+    @slot;
+  }
+}
+
+/* Colors. Components use the names below (bg-surface, fill-fan-father), never raw values. */
+:root {
+  color-scheme: light;
+  --background: #f8f8f3;
+  --surface: #fdfdf9;
+  --raised: #ffffff;
+  --muted: #eeeee7;
+  --foreground: #20211c;
+  --foreground-secondary: #6d6e66;
+  --border: #e4e4dc;
+  --border-strong: #c9c9be;
+  --accent: #39756a;
+  --primary: #24251f;
+  --primary-foreground: #ffffff;
+  --avatar: #e6ebe0;
+  --avatar-foreground: #59604f;
+  --fan-father: #d3c5b2;
+  --fan-mother: #b4cad9;
+  --fan-1: #dfd4c6;
+  --fan-2: #bfe3bf;
+  --fan-3: #c4d7e4;
+  --fan-4: #e6cbd0;
+  --cousin-1: #8a6112;
+  --cousin-2: #a3455a;
+  --cousin-3: #2b6896;
+  --cousin-4: #74539e;
+  --map-sea: #dfeae8;
+  --map-land: #f8f8f3;
+  --map-river: #c9dcda;
+  --map-line: #d2d8d0;
+  --map-line-strong: #b3beb5;
+  --map-dot: #3d524c;
+  --map-dot-active: #8b5e3c;
+  --map-dot-foreground: #ffffff;
+  --shadow-color: #0000000f;
+}
+/* Screen only, so printing always uses the light colors. */
+@media screen {
+  .dark {
+    color-scheme: dark;
+    --background: #171815;
+    --surface: #20211d;
+    --raised: #3a3b34;
+    --muted: #2d2e28;
+    --foreground: #ecece4;
+    --foreground-secondary: #a8a99e;
+    --border: #35362f;
+    --border-strong: #55564c;
+    --accent: #7fbcae;
+    --primary: #ecece4;
+    --primary-foreground: #20211c;
+    --avatar: #33352d;
+    --avatar-foreground: #d5d8c8;
+    --fan-father: #5f5342;
+    --fan-mother: #3d5668;
+    --fan-1: #51483c;
+    --fan-2: #38583b;
+    --fan-3: #375161;
+    --fan-4: #60454b;
+    --cousin-1: #dcb35f;
+    --cousin-2: #e593a4;
+    --cousin-3: #7fb2de;
+    --cousin-4: #bda0e6;
+    --map-sea: #131d1c;
+    --map-land: #2a2c26;
+    --map-river: #31504c;
+    --map-line: #3b3e36;
+    --map-line-strong: #5b5f54;
+    --map-dot: #4d7f73;
+    --map-dot-active: #a8693c;
+    --shadow-color: #00000059;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-muted: var(--muted);
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-avatar: var(--avatar);
+  --color-avatar-foreground: var(--avatar-foreground);
+  --color-fan-father: var(--fan-father);
+  --color-fan-mother: var(--fan-mother);
+  --color-fan-1: var(--fan-1);
+  --color-fan-2: var(--fan-2);
+  --color-fan-3: var(--fan-3);
+  --color-fan-4: var(--fan-4);
+  --color-cousin-1: var(--cousin-1);
+  --color-cousin-2: var(--cousin-2);
+  --color-cousin-3: var(--cousin-3);
+  --color-cousin-4: var(--cousin-4);
+  --color-map-sea: var(--map-sea);
+  --color-map-land: var(--map-land);
+  --color-map-line: var(--map-line);
+  --color-map-line-strong: var(--map-line-strong);
+  --color-map-dot: var(--map-dot);
+  --color-map-dot-active: var(--map-dot-active);
+  --color-map-dot-foreground: var(--map-dot-foreground);
+
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-serif: "Newsreader Variable", Georgia, serif;
+  --text-xs: 12.5px;
+  --text-xs--line-height: 1.5;
+  --text-sm: 14px;
+  --text-sm--line-height: 1.5;
+
+  --shadow-pill: 0 1px 2px var(--shadow-color), 0 6px 24px var(--shadow-color);
+  --shadow-panel: 0 8px 40px var(--shadow-color), 0 2px 12px var(--shadow-color);
+  --shadow-picture: 0 2px 10px var(--shadow-color), 0 1px 3px var(--shadow-color);
+  --shadow-tab: 0 1px 3px var(--shadow-color);
+
+  --animate-panel: panel 0.22s ease-out;
+  @keyframes panel {
+    from {
+      opacity: 0;
+      transform: translateX(16px);
+    }
+  }
+  --animate-sheet: sheet 0.22s ease-out;
+  @keyframes sheet {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    @apply bg-background font-sans text-sm wrap-break-word text-foreground antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    @apply cursor-pointer touch-manipulation text-left;
+  }
+  a {
+    @apply touch-manipulation;
+    text-underline-offset: 3px;
+  }
+  small {
+    @apply text-xs text-foreground-secondary;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+/* One person's tree fading into another's. Nothing can be tapped until it ends, so it is short. */
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 0.18s;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

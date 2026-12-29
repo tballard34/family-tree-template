@@ -1,0 +1,355 @@
+{
+  "branch": "10-sample-cousins",
+  "people": [
+    {
+      "id": "linden-maya",
+      "name": "Maya Linden",
+      "given": "Maya",
+      "surname": "Linden",
+      "sex": "F",
+      "living": true,
+      "familyOnly": true,
+      "order": -1,
+      "fatherId": "linden-david",
+      "motherId": "navarro-elena",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Family-only older sister behind the sample password.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "linden-hannah",
+      "name": "Hannah Linden",
+      "given": "Hannah",
+      "surname": "Linden",
+      "sex": "F",
+      "living": true,
+      "familyOnly": true,
+      "order": 1,
+      "fatherId": "linden-arthur-1936",
+      "motherId": "halstead-ruth",
+      "spouseIds": ["kestrel-owen"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Family-only aunt behind the sample password.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "kestrel-owen",
+      "name": "Owen Kestrel",
+      "given": "Owen",
+      "surname": "Kestrel",
+      "sex": "M",
+      "living": true,
+      "familyOnly": true,
+      "spouseIds": ["linden-hannah"],
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "kestrel-noah",
+      "name": "Noah Kestrel",
+      "given": "Noah",
+      "surname": "Kestrel",
+      "sex": "M",
+      "living": true,
+      "familyOnly": true,
+      "fatherId": "kestrel-owen",
+      "motherId": "linden-hannah",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Family-only 1st cousin behind the sample password.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "navarro-carlos-1966",
+      "name": "Carlos Navarro",
+      "given": "Carlos",
+      "surname": "Navarro",
+      "sex": "M",
+      "birth": "1966",
+      "birthYear": 1966,
+      "death": "2014",
+      "deathYear": 2014,
+      "fatherId": "navarro-mateo-1939",
+      "motherId": "marlowe-clara-1941",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as son of Mateo and Clara Navarro in his 2014 notice.",
+        "sourceIds": ["10-sample-carlos-obit"]
+      },
+      "story": "[Sample data] Architectural drafter in Albuquerque who restored mid-century courtyard homes.",
+      "events": [
+        {
+          "id": "10-sample-carlos-abq",
+          "type": "residence",
+          "date": "1995",
+          "year": 1995,
+          "title": "Architectural drafter in Albuquerque",
+          "place": "Albuquerque, New Mexico",
+          "lat": 35.0844,
+          "lon": -106.6504,
+          "sourceIds": ["10-sample-carlos-obit"]
+        }
+      ],
+      "sourceIds": ["10-sample-carlos-obit"]
+    },
+    {
+      "id": "linden-nora-1907",
+      "name": "Nora Linden",
+      "given": "Nora",
+      "surname": "Linden",
+      "sex": "F",
+      "birth": "1907",
+      "birthYear": 1907,
+      "death": "1992",
+      "deathYear": 1992,
+      "fatherId": "linden-thomas-1871",
+      "motherId": "briarwood-mary-1875",
+      "spouseIds": ["alderbrook-paul-1905"],
+      "known": "Designed three automated harbor beacons along the Maine coast (sample)",
+      "famous": true,
+      "portrait": "10-sample-lighthouse-sketch",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as daughter of shipwright Thomas Linden in a 1954 maritime profile.",
+        "sourceIds": ["10-sample-lighthouse-article"]
+      },
+      "story": "[Sample data] Trained as an optical engineer in Boston and designed three coastal harbor beacons along the Gulf of Maine.",
+      "events": [
+        {
+          "id": "10-sample-nora-beacon",
+          "type": "occupation",
+          "date": "1954",
+          "year": 1954,
+          "title": "Designed automated Maine harbor beacons",
+          "story": "[Sample data] Profiled in a New England engineering journal for her low-maintenance lens housings on outer Maine shoals.",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["10-sample-lighthouse-article"],
+          "artifactIds": ["10-sample-lighthouse-sketch"]
+        }
+      ],
+      "sourceIds": ["10-sample-lighthouse-article"]
+    },
+    {
+      "id": "alderbrook-paul-1905",
+      "name": "Paul Alderbrook",
+      "given": "Paul",
+      "surname": "Alderbrook",
+      "sex": "M",
+      "birth": "1905",
+      "birthYear": 1905,
+      "death": "1983",
+      "deathYear": 1983,
+      "spouseIds": ["linden-nora-1907"],
+      "events": [],
+      "sourceIds": ["10-sample-alderbrook-index"]
+    },
+    {
+      "id": "alderbrook-june-1934",
+      "name": "June Alderbrook",
+      "given": "June",
+      "surname": "Alderbrook",
+      "sex": "F",
+      "birth": "1934",
+      "birthYear": 1934,
+      "death": "2016",
+      "deathYear": 2016,
+      "fatherId": "alderbrook-paul-1905",
+      "motherId": "linden-nora-1907",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Listed as daughter of Paul and Nora Alderbrook in Maine records.",
+        "sourceIds": ["10-sample-alderbrook-index"]
+      },
+      "story": "[Sample data] Marine biologist who studied tidal pools in Bar Harbor.",
+      "events": [],
+      "sourceIds": ["10-sample-alderbrook-index"]
+    },
+    {
+      "id": "alderbrook-leo-1962",
+      "name": "Leo Alderbrook",
+      "given": "Leo",
+      "surname": "Alderbrook",
+      "sex": "M",
+      "birth": "1962",
+      "birthYear": 1962,
+      "death": "2017",
+      "deathYear": 2017,
+      "motherId": "alderbrook-june-1934",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as son of June Alderbrook in family notes.",
+        "sourceIds": ["10-sample-alderbrook-index"]
+      },
+      "story": "[Sample data] Boatbuilder in Camden, Maine.",
+      "events": [],
+      "sourceIds": ["10-sample-alderbrook-index"]
+    },
+    {
+      "id": "navarro-ines-1880",
+      "name": "Ines Navarro",
+      "given": "Ines",
+      "surname": "Navarro",
+      "sex": "F",
+      "birth": "1880",
+      "birthYear": 1880,
+      "death": "1964",
+      "deathYear": 1964,
+      "fatherId": "navarro-julian-1847",
+      "known": "Founded the Northern New Mexico Tinwork Cooperative in 1922 (sample)",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as sister of Rafael Navarro and daughter of Julian Navarro in the cooperative’s 1938 history.",
+        "sourceIds": ["10-sample-coop-book"]
+      },
+      "story": "[Sample data] Organized a neighborhood tinwork guild in Santa Fe in 1922, training younger artisans in traditional stamped frames.",
+      "events": [
+        {
+          "id": "10-sample-ines-coop",
+          "type": "occupation",
+          "date": "1922",
+          "year": 1922,
+          "title": "Founded the Tinwork Cooperative",
+          "story": "[Sample data] Brought fourteen Santa Fe artisans together to sell pierced-tin frames and candlesticks directly to visitors.",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["10-sample-coop-book"]
+        }
+      ],
+      "sourceIds": ["10-sample-coop-book"]
+    },
+    {
+      "id": "marlowe-beatrice-1881",
+      "name": "Beatrice Marlowe",
+      "given": "Beatrice",
+      "surname": "Marlowe",
+      "sex": "F",
+      "birth": "1881",
+      "birthYear": 1881,
+      "death": "1959",
+      "deathYear": 1959,
+      "fatherId": "marlowe-hugh-1851",
+      "known": "Compiled a 1914 field guide to Lake Superior shoreline flora (sample)",
+      "famous": true,
+      "portrait": "10-sample-botany-plate",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Author preface names father Hugh Marlowe of Duluth.",
+        "sourceIds": ["10-sample-botany-book"]
+      },
+      "story": "[Sample data] Self-taught botanist who pressed more than four hundred Lake Superior shoreline specimens and illustrated her own 1914 field guide.",
+      "events": [
+        {
+          "id": "10-sample-beatrice-book",
+          "type": "other",
+          "date": "1914",
+          "year": 1914,
+          "title": "Published Lake Superior Flora field guide",
+          "story": "[Sample data] Published an illustrated guide to north-shore wildflowers and mosses collected along the rocky points above Duluth.",
+          "place": "Duluth, Minnesota",
+          "lat": 46.7867,
+          "lon": -92.1005,
+          "sourceIds": ["10-sample-botany-book"],
+          "artifactIds": ["10-sample-botany-plate"]
+        }
+      ],
+      "sourceIds": ["10-sample-botany-book"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "10-sample-carlos-obit",
+      "title": "Carlos Navarro Notice (fictional sample)",
+      "kind": "obituary",
+      "repository": "Sample Local Paper (fictional)",
+      "url": "https://example.com/sample-records/carlos-navarro-2014",
+      "citation": "[Sample data] Fictional 2014 Albuquerque notice for Carlos Navarro, son of Mateo and Clara Navarro.",
+      "accessed": "full"
+    },
+    {
+      "id": "10-sample-lighthouse-article",
+      "title": "Coastal Beacon Engineer Nora Linden (fictional sample)",
+      "kind": "newspaper",
+      "repository": "Sample Engineering Journal (fictional)",
+      "url": "https://example.com/sample-records/nora-linden-1954",
+      "citation": "[Sample data] Fictional 1954 New England engineering profile of Nora Linden, daughter of Portland shipwright Thomas Linden.",
+      "accessed": "full",
+      "excerpt": "Miss Nora Linden of Portland has completed her third automated beacon housing along the outer shoals."
+    },
+    {
+      "id": "10-sample-alderbrook-index",
+      "title": "Maine Coastal Family Index (fictional sample)",
+      "kind": "record index",
+      "repository": "Sample Maine Archive (fictional)",
+      "url": "https://example.com/sample-records/alderbrook-index",
+      "citation": "[Sample data] Fictional Maine vital index linking Paul and Nora Alderbrook, June Alderbrook, and Leo Alderbrook.",
+      "accessed": "full"
+    },
+    {
+      "id": "10-sample-coop-book",
+      "title": "Crafts of Northern New Mexico (fictional sample book)",
+      "kind": "published book",
+      "repository": "Sample University Press (fictional)",
+      "url": "https://example.com/sample-records/nm-tinwork-1938",
+      "citation": "[Sample data] Fictional 1938 craft history crediting Ines Navarro, daughter of Julian Navarro, with founding the 1922 tinwork guild.",
+      "accessed": "full",
+      "excerpt": "In 1922 Ines Navarro gathered fourteen neighbors into a cooperative workshop near her brother Rafael’s bench."
+    },
+    {
+      "id": "10-sample-botany-book",
+      "title": "Shoreline Flora of Lake Superior, 1914 (fictional sample book)",
+      "kind": "published book",
+      "repository": "Sample Botanical Library (fictional)",
+      "url": "https://example.com/sample-records/superior-flora-1914",
+      "citation": "[Sample data] Fictional 1914 field guide by Beatrice Marlowe, dedicated to her father Hugh Marlowe of Duluth.",
+      "accessed": "full",
+      "excerpt": "Plate XII — Wild rosemary and shore saxifrage gathered along the basalt ledges north of Duluth."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "10-sample-lighthouse-sketch",
+      "title": "Harbor Beacon Lens Diagram — Nora Linden (Sample)",
+      "kind": "newspaper",
+      "date": "1954",
+      "year": 1954,
+      "file": "artifacts/10-sample-cousins/10-sample-lighthouse-sketch.jpg",
+      "width": 1000,
+      "height": 800,
+      "description": "[Sample data] Generated fictional engineering sketch for Nora Linden’s Maine coastal beacon.",
+      "personIds": ["linden-nora-1907"],
+      "sourceId": "10-sample-lighthouse-article",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person"
+    },
+    {
+      "id": "10-sample-botany-plate",
+      "title": "Lake Superior Flora Plate XII — Beatrice Marlowe (Sample)",
+      "kind": "book page",
+      "date": "1914",
+      "year": 1914,
+      "file": "artifacts/10-sample-cousins/10-sample-botany-plate.jpg",
+      "width": 900,
+      "height": 1100,
+      "description": "[Sample data] Generated fictional botanical plate from Beatrice Marlowe’s 1914 field guide.",
+      "personIds": ["marlowe-beatrice-1881"],
+      "sourceId": "10-sample-botany-book",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person"
+    }
+  ],
+  "leads": []
+}

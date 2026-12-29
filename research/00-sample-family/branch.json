@@ -1,0 +1,1260 @@
+{
+  "branch": "00-sample-family",
+  "people": [
+    {
+      "id": "linden-sam",
+      "name": "Sam Linden",
+      "given": "Sam",
+      "surname": "Linden",
+      "sex": "M",
+      "living": true,
+      "fatherId": "linden-david",
+      "motherId": "navarro-elena",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Starting anchor confirmed by family notes.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "linden-david",
+      "name": "David Linden",
+      "given": "David",
+      "surname": "Linden",
+      "sex": "M",
+      "living": true,
+      "fatherId": "linden-arthur-1936",
+      "motherId": "halstead-ruth",
+      "spouseIds": ["navarro-elena"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Confirmed by family notes.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "navarro-elena",
+      "name": "Elena Navarro",
+      "given": "Elena",
+      "surname": "Navarro",
+      "sex": "F",
+      "living": true,
+      "fatherId": "navarro-mateo-1939",
+      "motherId": "marlowe-clara-1941",
+      "spouseIds": ["linden-david"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Confirmed by family notes.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "linden-arthur-1936",
+      "name": "Arthur Linden",
+      "given": "Arthur",
+      "surname": "Linden",
+      "sex": "M",
+      "birth": "14 May 1936",
+      "birthYear": 1936,
+      "death": "8 Nov 2018",
+      "deathYear": 2018,
+      "fatherId": "linden-walter-1904",
+      "motherId": "lindholm-astrid-1908",
+      "spouseIds": ["halstead-ruth"],
+      "portrait": "00-sample-harbor-photo",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Listed as age 3 son in Walter and Astrid Linden’s 1940 Portland household.",
+        "sourceIds": ["00-sample-1940-census"]
+      },
+      "story": "[Sample data] Known in the family as Art, he spent four decades surveying wooden hulls and docks around Portland harbor.",
+      "events": [
+        {
+          "id": "00-sample-art-birth",
+          "type": "birth",
+          "date": "14 May 1936",
+          "year": 1936,
+          "title": "Born in Portland",
+          "story": "[Sample data] Born in Portland, Maine, to Walter Linden and Astrid Lindholm.",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["00-sample-1940-census"]
+        },
+        {
+          "id": "00-sample-art-work",
+          "type": "occupation",
+          "date": "1962",
+          "year": 1962,
+          "title": "Marine surveyor on the waterfront",
+          "story": "[Sample data] Opened a small marine surveying office near the Portland piers, keeping his grandfather Thomas’s brass dividers on his desk.",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["00-sample-conv"],
+          "artifactIds": ["00-sample-harbor-photo"]
+        },
+        {
+          "id": "00-sample-art-death",
+          "type": "death",
+          "date": "8 Nov 2018",
+          "year": 2018,
+          "title": "Died in Portland",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["00-sample-conv"]
+        }
+      ],
+      "sourceIds": ["00-sample-1940-census", "00-sample-harbor-photo", "00-sample-conv"]
+    },
+    {
+      "id": "halstead-ruth",
+      "name": "Ruth Halstead",
+      "given": "Ruth",
+      "surname": "Halstead",
+      "sex": "F",
+      "living": true,
+      "fatherId": "halstead-henry-1910",
+      "motherId": "fernwood-grace-1913",
+      "spouseIds": ["linden-arthur-1936"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Confirmed by family notes.",
+        "sourceIds": ["00-sample-conv"]
+      },
+      "events": [],
+      "sourceIds": ["00-sample-conv"]
+    },
+    {
+      "id": "navarro-mateo-1939",
+      "name": "Mateo Navarro",
+      "given": "Mateo",
+      "surname": "Navarro",
+      "sex": "M",
+      "birth": "3 Mar 1939",
+      "birthYear": 1939,
+      "death": "19 Jun 2021",
+      "deathYear": 2021,
+      "fatherId": "navarro-diego-1909",
+      "motherId": "solis-carmen-1912",
+      "spouseIds": ["marlowe-clara-1941"],
+      "portrait": "00-sample-mateo-portrait",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Listed as age 1 son in Diego and Carmen Navarro’s 1940 Santa Fe census entry.",
+        "sourceIds": ["00-sample-1940-nm"]
+      },
+      "story": "[Sample data] A civil engineer in Santa Fe who sketched adobe lintels and bridges in pocket notebooks.",
+      "events": [
+        {
+          "id": "00-sample-mateo-birth",
+          "type": "birth",
+          "date": "3 Mar 1939",
+          "year": 1939,
+          "title": "Born in Santa Fe",
+          "story": "[Sample data] Born in Santa Fe, New Mexico, where his father Diego taught woodworking and metalwork.",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-1940-nm"]
+        },
+        {
+          "id": "00-sample-mateo-marr",
+          "type": "marriage",
+          "date": "15 Jun 1963",
+          "year": 1963,
+          "title": "Married Clara Marlowe",
+          "story": "[Sample data] Married Clara Marlowe in Denver after meeting through a university drafting project.",
+          "place": "Denver, Colorado",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "withPersonIds": ["marlowe-clara-1941"],
+          "sourceIds": ["00-sample-marlowe-obit"]
+        },
+        {
+          "id": "00-sample-mateo-death",
+          "type": "death",
+          "date": "19 Jun 2021",
+          "year": 2021,
+          "title": "Died in Santa Fe",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-conv"]
+        }
+      ],
+      "sourceIds": ["00-sample-1940-nm", "00-sample-mateo-portrait", "00-sample-marlowe-obit"]
+    },
+    {
+      "id": "marlowe-clara-1941",
+      "name": "Clara Marlowe",
+      "given": "Clara",
+      "surname": "Marlowe",
+      "sex": "F",
+      "birth": "22 Sep 1941",
+      "birthYear": 1941,
+      "death": "11 Jan 2019",
+      "deathYear": 2019,
+      "fatherId": "marlowe-edward-1911",
+      "motherId": "oakridge-helen-1915",
+      "spouseIds": ["navarro-mateo-1939"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as daughter of Edward Marlowe and Helen Oakridge in her 2019 memorial notice.",
+        "sourceIds": ["00-sample-marlowe-obit"]
+      },
+      "story": "[Sample data] Born overlooking Lake Superior in Duluth, she spent forty years as a reference librarian in Santa Fe.",
+      "events": [
+        {
+          "id": "00-sample-clara-birth",
+          "type": "birth",
+          "date": "22 Sep 1941",
+          "year": 1941,
+          "title": "Born in Duluth",
+          "story": "[Sample data] Born in Duluth, Minnesota, to Edward Marlowe and Helen Oakridge.",
+          "place": "Duluth, Minnesota",
+          "lat": 46.7867,
+          "lon": -92.1005,
+          "sourceIds": ["00-sample-marlowe-obit"]
+        },
+        {
+          "id": "00-sample-clara-work",
+          "type": "occupation",
+          "date": "1971",
+          "year": 1971,
+          "title": "Reference librarian in Santa Fe",
+          "story": "[Sample data] Joined the Santa Fe public library, where she cataloged local territorial maps and newspapers.",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-marlowe-obit"]
+        },
+        {
+          "id": "00-sample-clara-death",
+          "type": "death",
+          "date": "11 Jan 2019",
+          "year": 2019,
+          "title": "Died in Santa Fe",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-marlowe-obit"]
+        }
+      ],
+      "sourceIds": ["00-sample-marlowe-obit"]
+    },
+    {
+      "id": "linden-walter-1904",
+      "name": "Walter Linden",
+      "given": "Walter",
+      "surname": "Linden",
+      "sex": "M",
+      "birth": "1904",
+      "birthYear": 1904,
+      "death": "1981",
+      "deathYear": 1981,
+      "fatherId": "linden-thomas-1871",
+      "motherId": "briarwood-mary-1875",
+      "spouseIds": ["lindholm-astrid-1908"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Listed as son of Thomas and Mary Linden in Portland records.",
+        "sourceIds": ["00-sample-1940-census", "00-sample-harbor-ledger"]
+      },
+      "story": "[Sample data] A marine supply clerk in Portland who married Astrid Lindholm in 1931.",
+      "events": [
+        {
+          "id": "00-sample-walter-census",
+          "type": "census",
+          "date": "Apr 1940",
+          "year": 1940,
+          "title": "Living on Danforth Street",
+          "story": "[Sample data] Enumerated in Portland as a marine hardware clerk with his wife Astrid and three-year-old son Arthur.",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["00-sample-1940-census"]
+        }
+      ],
+      "sourceIds": ["00-sample-1940-census"]
+    },
+    {
+      "id": "lindholm-astrid-1908",
+      "name": "Astrid Lindholm",
+      "given": "Astrid",
+      "surname": "Lindholm",
+      "sex": "F",
+      "birth": "1908",
+      "birthYear": 1908,
+      "death": "1995",
+      "deathYear": 1995,
+      "fatherId": "lindholm-sven-1879",
+      "motherId": "holmberg-elsa-1882",
+      "spouseIds": ["linden-walter-1904"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named with parents Sven Lindholm and Elsa Holmberg in Gothenburg parish extracts.",
+        "sourceIds": ["00-sample-sweden-parish"]
+      },
+      "story": "[Sample data] Emigrated from Gothenburg to Boston at age eighteen with a painted wooden trunk and settled in Portland, Maine.",
+      "events": [
+        {
+          "id": "00-sample-astrid-birth",
+          "type": "birth",
+          "date": "1908",
+          "year": 1908,
+          "title": "Born in Gothenburg",
+          "story": "[Sample data] Recorded in the Gothenburg parish register as daughter of Sven Lindholm and Elsa Holmberg.",
+          "place": "Gothenburg, Sweden",
+          "lat": 57.7089,
+          "lon": 11.9746,
+          "sourceIds": ["00-sample-sweden-parish"]
+        },
+        {
+          "id": "00-sample-astrid-immi",
+          "type": "immigration",
+          "date": "12 Sep 1926",
+          "year": 1926,
+          "title": "Landed at Boston",
+          "story": "[Sample data] Arrived at Boston from Gothenburg aboard a North Atlantic steamer, bound for relatives in coastal Maine.",
+          "place": "Boston, Massachusetts",
+          "lat": 42.3601,
+          "lon": -71.0589,
+          "sourceIds": ["00-sample-manifest"],
+          "artifactIds": ["00-sample-manifest"]
+        }
+      ],
+      "sourceIds": ["00-sample-sweden-parish", "00-sample-manifest", "00-sample-1940-census"]
+    },
+    {
+      "id": "linden-thomas-1871",
+      "name": "Thomas Linden",
+      "given": "Thomas",
+      "surname": "Linden",
+      "sex": "M",
+      "birth": "1871",
+      "birthYear": 1871,
+      "death": "1948",
+      "deathYear": 1948,
+      "fatherId": "linden-william-1842",
+      "spouseIds": ["briarwood-mary-1875"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Bath town sketch and 1900 census align Thomas as William Linden’s eldest son.",
+        "sourceIds": ["00-sample-1900-census", "00-sample-bath-book"]
+      },
+      "story": "[Sample data] Master shipwright in Portland, Maine, who framed coastal schooners after apprenticing in Bath.",
+      "events": [
+        {
+          "id": "00-sample-thomas-1900",
+          "type": "census",
+          "date": "Jun 1900",
+          "year": 1900,
+          "title": "Ship carpenter in Portland",
+          "story": "[Sample data] Counted in the 1900 federal census in Portland with his wife Mary, giving his trade as ship carpenter.",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["00-sample-1900-census"],
+          "artifactIds": ["00-sample-1900-census"]
+        },
+        {
+          "id": "00-sample-thomas-ledger",
+          "type": "occupation",
+          "date": "Nov 1912",
+          "year": 1912,
+          "title": "Lead shipwright in the harbor ledger",
+          "story": "[Sample data] Signed off on two coastal cargo hulls in the Portland harbor ledger during a week of November fog.",
+          "place": "Portland, Maine",
+          "lat": 43.6591,
+          "lon": -70.2568,
+          "sourceIds": ["00-sample-harbor-ledger"],
+          "artifactIds": ["00-sample-harbor-ledger"]
+        }
+      ],
+      "sourceIds": ["00-sample-1900-census", "00-sample-harbor-ledger", "00-sample-bath-book"]
+    },
+    {
+      "id": "briarwood-mary-1875",
+      "name": "Mary Briarwood",
+      "given": "Mary",
+      "surname": "Briarwood",
+      "sex": "F",
+      "birth": "1875",
+      "birthYear": 1875,
+      "death": "1952",
+      "deathYear": 1952,
+      "spouseIds": ["linden-thomas-1871"],
+      "story": "[Sample data] Married Thomas Linden in Maine and kept boarders for nearby shipyard apprentices.",
+      "events": [],
+      "sourceIds": ["00-sample-1900-census"]
+    },
+    {
+      "id": "linden-william-1842",
+      "name": "William Linden",
+      "given": "William",
+      "surname": "Linden",
+      "sex": "M",
+      "birth": "1842",
+      "birthYear": 1842,
+      "death": "1919",
+      "deathYear": 1919,
+      "fatherId": "linden-nathaniel-1812",
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Listed as son of Nathaniel Linden in the 1894 Bath maritime history.",
+        "sourceIds": ["00-sample-bath-book"]
+      },
+      "story": "[Sample data] Worked as a caulker and timber inspector along the Kennebec River in Bath, Maine.",
+      "events": [
+        {
+          "id": "00-sample-william-bath",
+          "type": "residence",
+          "date": "1868",
+          "year": 1868,
+          "title": "Timber inspector in Bath",
+          "story": "[Sample data] Listed among Bath’s Kennebec shipyard inspectors in a local maritime register.",
+          "place": "Bath, Maine",
+          "lat": 43.9106,
+          "lon": -69.8206,
+          "sourceIds": ["00-sample-bath-book"]
+        }
+      ],
+      "sourceIds": ["00-sample-bath-book"]
+    },
+    {
+      "id": "linden-nathaniel-1812",
+      "name": "Nathaniel Linden",
+      "given": "Nathaniel",
+      "surname": "Linden",
+      "sex": "M",
+      "birth": "1812",
+      "birthYear": 1812,
+      "death": "1889",
+      "deathYear": 1889,
+      "fatherId": "linden-ezra-1781",
+      "parentEvidence": {
+        "confidence": "probable",
+        "reasoning": "[Sample data] Bath town history and Salem probate abstracts point to Ezra Linden as his father, though no birth register survives.",
+        "sourceIds": ["00-sample-bath-book"]
+      },
+      "story": "[Sample data] Moved north from Salem to Bath in the 1830s as wooden shipbuilding expanded along the Kennebec.",
+      "events": [
+        {
+          "id": "00-sample-nath-move",
+          "type": "residence",
+          "date": "c. 1835",
+          "year": 1835,
+          "title": "Settled in Bath, Maine",
+          "story": "[Sample data] Appears in Kennebec shipyard pay lists in the mid-1830s after leaving Salem.",
+          "place": "Bath, Maine",
+          "lat": 43.9106,
+          "lon": -69.8206,
+          "approximateLocation": true,
+          "sourceIds": ["00-sample-bath-book"]
+        }
+      ],
+      "sourceIds": ["00-sample-bath-book"]
+    },
+    {
+      "id": "linden-ezra-1781",
+      "name": "Ezra Linden",
+      "given": "Ezra",
+      "surname": "Linden",
+      "sex": "M",
+      "birth": "c. 1781",
+      "birthYear": 1781,
+      "death": "1856",
+      "deathYear": 1856,
+      "story": "[Sample data] Cooper and barrel-maker in Salem, Massachusetts, supplying salt-fish merchants.",
+      "events": [
+        {
+          "id": "00-sample-ezra-birth",
+          "type": "birth",
+          "date": "c. 1781",
+          "year": 1781,
+          "title": "Born near Salem",
+          "story": "[Sample data] Earliest documented anchor on the fictional sample Linden line, recorded as a Salem cooper.",
+          "place": "Salem, Massachusetts",
+          "lat": 42.5195,
+          "lon": -70.8967,
+          "approximateLocation": true,
+          "sourceIds": ["00-sample-bath-book"]
+        }
+      ],
+      "sourceIds": ["00-sample-bath-book"]
+    },
+    {
+      "id": "lindholm-sven-1879",
+      "name": "Sven Lindholm",
+      "given": "Sven",
+      "surname": "Lindholm",
+      "sex": "M",
+      "birth": "1879",
+      "birthYear": 1879,
+      "death": "1944",
+      "deathYear": 1944,
+      "spouseIds": ["holmberg-elsa-1882"],
+      "story": "[Sample data] Machinist at the Gothenburg docks.",
+      "events": [],
+      "sourceIds": ["00-sample-sweden-parish"]
+    },
+    {
+      "id": "holmberg-elsa-1882",
+      "name": "Elsa Holmberg",
+      "given": "Elsa",
+      "surname": "Holmberg",
+      "sex": "F",
+      "birth": "1882",
+      "birthYear": 1882,
+      "death": "1960",
+      "deathYear": 1960,
+      "spouseIds": ["lindholm-sven-1879"],
+      "story": "[Sample data] Seamstress in Gothenburg whose daughter Astrid emigrated to New England in 1926.",
+      "events": [],
+      "sourceIds": ["00-sample-sweden-parish"]
+    },
+    {
+      "id": "halstead-henry-1910",
+      "name": "Henry Halstead",
+      "given": "Henry",
+      "surname": "Halstead",
+      "sex": "M",
+      "birth": "1910",
+      "birthYear": 1910,
+      "death": "1988",
+      "deathYear": 1988,
+      "fatherId": "halstead-samuel-1878",
+      "motherId": "kestrel-ann-1881",
+      "spouseIds": ["fernwood-grace-1913"],
+      "parentEvidence": {
+        "confidence": "probable",
+        "reasoning": "[Sample data] The 1930 Boston census places a 20-year-old Henry with Samuel and Ann Halstead; no other Henry Halstead of that age appears in Suffolk County.",
+        "sourceIds": ["00-sample-1930-ma"]
+      },
+      "story": "[Sample data] Trained as an electrical lineman in Boston before moving north to Maine.",
+      "events": [
+        {
+          "id": "00-sample-henry-1930",
+          "type": "census",
+          "date": "Apr 1930",
+          "year": 1930,
+          "title": "Apprentice electrician in Boston",
+          "story": "[Sample data] Enumerated in Boston with parents Samuel and Ann Halstead, working as an electrical apprentice.",
+          "place": "Boston, Massachusetts",
+          "lat": 42.3601,
+          "lon": -71.0589,
+          "sourceIds": ["00-sample-1930-ma"]
+        }
+      ],
+      "sourceIds": ["00-sample-1930-ma"]
+    },
+    {
+      "id": "fernwood-grace-1913",
+      "name": "Grace Fernwood",
+      "given": "Grace",
+      "surname": "Fernwood",
+      "sex": "F",
+      "birth": "1913",
+      "birthYear": 1913,
+      "death": "2001",
+      "deathYear": 2001,
+      "fatherId": "fernwood-caleb-1882",
+      "spouseIds": ["halstead-henry-1910"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as daughter of Caleb Fernwood in Burlington family notes and 1930 Boston records.",
+        "sourceIds": ["00-sample-vt-directory", "00-sample-1930-ma"]
+      },
+      "story": "[Sample data] Grew up on a Vermont apple orchard and studied bookkeeping in Boston.",
+      "events": [
+        {
+          "id": "00-sample-grace-birth",
+          "type": "birth",
+          "date": "1913",
+          "year": 1913,
+          "title": "Born in Burlington",
+          "story": "[Sample data] Born near Burlington, Vermont, on her father Caleb’s hillside orchard.",
+          "place": "Burlington, Vermont",
+          "lat": 44.4759,
+          "lon": -73.2121,
+          "sourceIds": ["00-sample-vt-directory"]
+        }
+      ],
+      "sourceIds": ["00-sample-vt-directory", "00-sample-1930-ma"]
+    },
+    {
+      "id": "halstead-samuel-1878",
+      "name": "Samuel Halstead",
+      "given": "Samuel",
+      "surname": "Halstead",
+      "sex": "M",
+      "birth": "1878",
+      "birthYear": 1878,
+      "death": "1949",
+      "deathYear": 1949,
+      "spouseIds": ["kestrel-ann-1881"],
+      "story": "[Sample data] Born near Bristol, England, and worked as a printer in Boston.",
+      "events": [
+        {
+          "id": "00-sample-samuel-bristol",
+          "type": "birth",
+          "date": "1878",
+          "year": 1878,
+          "title": "Born in Bristol",
+          "story": "[Sample data] Gives Bristol, England, as his birthplace in the 1930 Boston census.",
+          "place": "Bristol, England",
+          "lat": 51.4545,
+          "lon": -2.5879,
+          "approximateLocation": true,
+          "sourceIds": ["00-sample-1930-ma"]
+        }
+      ],
+      "sourceIds": ["00-sample-1930-ma"]
+    },
+    {
+      "id": "kestrel-ann-1881",
+      "name": "Ann Kestrel",
+      "given": "Ann",
+      "surname": "Kestrel",
+      "sex": "F",
+      "birth": "1881",
+      "birthYear": 1881,
+      "death": "1957",
+      "deathYear": 1957,
+      "spouseIds": ["halstead-samuel-1878"],
+      "events": [],
+      "sourceIds": ["00-sample-1930-ma"]
+    },
+    {
+      "id": "fernwood-caleb-1882",
+      "name": "Caleb Fernwood",
+      "given": "Caleb",
+      "surname": "Fernwood",
+      "sex": "M",
+      "birth": "1882",
+      "birthYear": 1882,
+      "death": "1955",
+      "deathYear": 1955,
+      "story": "[Sample data] Kept a cloth-bound orchard ledger outside Burlington, Vermont, tracking every autumn’s first frost.",
+      "notes": "[Sample note] A Burlington directory lists a Silas Fernwood on the same road in 1885; recorded as a lead until a birth record confirms the link.",
+      "events": [
+        {
+          "id": "00-sample-caleb-orchard",
+          "type": "occupation",
+          "date": "1918",
+          "year": 1918,
+          "title": "Shipped forty barrels of apples to Boston",
+          "story": "[Sample data] Recorded shipping forty barrels from Burlington to Boston produce dealers in October 1918.",
+          "place": "Burlington, Vermont",
+          "lat": 44.4759,
+          "lon": -73.2121,
+          "sourceIds": ["00-sample-vt-directory"]
+        }
+      ],
+      "sourceIds": ["00-sample-vt-directory"]
+    },
+    {
+      "id": "navarro-diego-1909",
+      "name": "Diego Navarro",
+      "given": "Diego",
+      "surname": "Navarro",
+      "sex": "M",
+      "birth": "1909",
+      "birthYear": 1909,
+      "death": "1984",
+      "deathYear": 1984,
+      "fatherId": "navarro-rafael-1877",
+      "motherId": "morales-lucia-1880",
+      "spouseIds": ["solis-carmen-1912"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Linked to Rafael and Lucia Navarro in Santa Fe family and census records.",
+        "sourceIds": ["00-sample-1940-nm", "00-sample-tinwork-clipping"]
+      },
+      "story": "[Sample data] Taught woodworking and metalworking in Santa Fe schools after learning tinwork in his father’s shop.",
+      "events": [
+        {
+          "id": "00-sample-diego-1940",
+          "type": "census",
+          "date": "Apr 1940",
+          "year": 1940,
+          "title": "Shop teacher in Santa Fe",
+          "story": "[Sample data] Listed in Santa Fe with his wife Carmen and infant son Mateo.",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-1940-nm"]
+        }
+      ],
+      "sourceIds": ["00-sample-1940-nm"]
+    },
+    {
+      "id": "solis-carmen-1912",
+      "name": "Carmen Solis",
+      "given": "Carmen",
+      "surname": "Solis",
+      "sex": "F",
+      "birth": "1912",
+      "birthYear": 1912,
+      "death": "1998",
+      "deathYear": 1998,
+      "fatherId": "solis-tomas-1881",
+      "spouseIds": ["navarro-diego-1909"],
+      "parentEvidence": {
+        "confidence": "probable",
+        "reasoning": "[Sample data] Taos county index and Santa Fe census birthplaces agree on Tomas Solis as her father.",
+        "sourceIds": ["00-sample-1940-nm"]
+      },
+      "story": "[Sample data] Born in Taos, New Mexico, and moved to Santa Fe after marrying Diego Navarro.",
+      "events": [
+        {
+          "id": "00-sample-carmen-birth",
+          "type": "birth",
+          "date": "1912",
+          "year": 1912,
+          "title": "Born in Taos",
+          "story": "[Sample data] Born in Taos, New Mexico.",
+          "place": "Taos, New Mexico",
+          "lat": 36.4072,
+          "lon": -105.5731,
+          "sourceIds": ["00-sample-1940-nm"]
+        }
+      ],
+      "sourceIds": ["00-sample-1940-nm"]
+    },
+    {
+      "id": "navarro-rafael-1877",
+      "name": "Rafael Navarro",
+      "given": "Rafael",
+      "surname": "Navarro",
+      "sex": "M",
+      "birth": "1877",
+      "birthYear": 1877,
+      "death": "1951",
+      "deathYear": 1951,
+      "fatherId": "navarro-julian-1847",
+      "spouseIds": ["morales-lucia-1880"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as son of Julian Navarro in the 1904 Santa Fe workshop notice.",
+        "sourceIds": ["00-sample-tinwork-clipping"]
+      },
+      "story": "[Sample data] Tinsmith off the Santa Fe plaza who crafted pierced-tin lantern frames and copper repairs.",
+      "events": [
+        {
+          "id": "00-sample-rafael-shop",
+          "type": "occupation",
+          "date": "Oct 1904",
+          "year": 1904,
+          "title": "Opened tinwork bench near the plaza",
+          "story": "[Sample data] Announced his metalworking and pierced-tin lantern bench a block east of the Santa Fe plaza.",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-tinwork-clipping"],
+          "artifactIds": ["00-sample-tinwork-clipping"]
+        }
+      ],
+      "sourceIds": ["00-sample-tinwork-clipping"]
+    },
+    {
+      "id": "morales-lucia-1880",
+      "name": "Lucia Morales",
+      "given": "Lucia",
+      "surname": "Morales",
+      "sex": "F",
+      "birth": "1880",
+      "birthYear": 1880,
+      "death": "1962",
+      "deathYear": 1962,
+      "spouseIds": ["navarro-rafael-1877"],
+      "events": [],
+      "sourceIds": ["00-sample-tinwork-clipping"]
+    },
+    {
+      "id": "navarro-julian-1847",
+      "name": "Julian Navarro",
+      "given": "Julian",
+      "surname": "Navarro",
+      "sex": "M",
+      "birth": "1847",
+      "birthYear": 1847,
+      "death": "1918",
+      "deathYear": 1918,
+      "story": "[Sample data] Freighter and harness repairman who settled in northern New Mexico in the 1870s.",
+      "events": [
+        {
+          "id": "00-sample-julian-nm",
+          "type": "residence",
+          "date": "1877",
+          "year": 1877,
+          "title": "Living in Santa Fe",
+          "place": "Santa Fe, New Mexico",
+          "lat": 35.687,
+          "lon": -105.9378,
+          "sourceIds": ["00-sample-tinwork-clipping"]
+        }
+      ],
+      "sourceIds": ["00-sample-tinwork-clipping"]
+    },
+    {
+      "id": "solis-tomas-1881",
+      "name": "Tomas Solis",
+      "given": "Tomas",
+      "surname": "Solis",
+      "sex": "M",
+      "birth": "1881",
+      "birthYear": 1881,
+      "death": "1953",
+      "deathYear": 1953,
+      "story": "[Sample data] Adobe builder in Taos, New Mexico.",
+      "events": [],
+      "sourceIds": ["00-sample-1940-nm"]
+    },
+    {
+      "id": "marlowe-edward-1911",
+      "name": "Edward Marlowe",
+      "given": "Edward",
+      "surname": "Marlowe",
+      "sex": "M",
+      "birth": "1911",
+      "birthYear": 1911,
+      "death": "1979",
+      "deathYear": 1979,
+      "fatherId": "marlowe-george-1879",
+      "motherId": "ashwood-edith-1883",
+      "spouseIds": ["oakridge-helen-1915"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Duluth harbor notes and family obituary link Edward to George and Edith Marlowe.",
+        "sourceIds": ["00-sample-marlowe-obit", "00-sample-harbor-map"]
+      },
+      "story": "[Sample data] Railroad dispatcher in Duluth, Minnesota.",
+      "events": [],
+      "sourceIds": ["00-sample-marlowe-obit"]
+    },
+    {
+      "id": "oakridge-helen-1915",
+      "name": "Helen Oakridge",
+      "given": "Helen",
+      "surname": "Oakridge",
+      "sex": "F",
+      "birth": "1915",
+      "birthYear": 1915,
+      "death": "2003",
+      "deathYear": 2003,
+      "fatherId": "oakridge-martin-1884",
+      "spouseIds": ["marlowe-edward-1911"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Named as daughter of Martin Oakridge in Columbus marriage index.",
+        "sourceIds": ["00-sample-ohio-index"]
+      },
+      "story": "[Sample data] Grew up in Columbus, Ohio, and moved north to Duluth after marrying Edward Marlowe.",
+      "events": [
+        {
+          "id": "00-sample-helen-birth",
+          "type": "birth",
+          "date": "1915",
+          "year": 1915,
+          "title": "Born in Columbus",
+          "story": "[Sample data] Born in Columbus, Ohio, to Martin Oakridge.",
+          "place": "Columbus, Ohio",
+          "lat": 39.9612,
+          "lon": -82.9988,
+          "sourceIds": ["00-sample-ohio-index"]
+        }
+      ],
+      "sourceIds": ["00-sample-ohio-index", "00-sample-marlowe-obit"]
+    },
+    {
+      "id": "marlowe-george-1879",
+      "name": "George Marlowe",
+      "given": "George",
+      "surname": "Marlowe",
+      "sex": "M",
+      "birth": "1879",
+      "birthYear": 1879,
+      "death": "1954",
+      "deathYear": 1954,
+      "fatherId": "marlowe-hugh-1851",
+      "spouseIds": ["ashwood-edith-1883"],
+      "parentEvidence": {
+        "confidence": "proven",
+        "reasoning": "[Sample data] Duluth waterfront sketch names George and sister Beatrice as children of Hugh Marlowe.",
+        "sourceIds": ["00-sample-harbor-map"]
+      },
+      "story": "[Sample data] Marine engineer on Lake Superior freighters who spent winters overhauling boilers in Duluth harbor.",
+      "events": [
+        {
+          "id": "00-sample-george-harbor",
+          "type": "occupation",
+          "date": "Dec 1905",
+          "year": 1905,
+          "title": "Wintered in Duluth harbor",
+          "story": "[Sample data] Docked at the Duluth ship canal after a late-season Lake Superior gale and worked winter boiler repairs.",
+          "place": "Duluth, Minnesota",
+          "lat": 46.7867,
+          "lon": -92.1005,
+          "sourceIds": ["00-sample-harbor-map"],
+          "artifactIds": ["00-sample-harbor-map"]
+        }
+      ],
+      "sourceIds": ["00-sample-harbor-map"]
+    },
+    {
+      "id": "ashwood-edith-1883",
+      "name": "Edith Ashwood",
+      "given": "Edith",
+      "surname": "Ashwood",
+      "sex": "F",
+      "birth": "1883",
+      "birthYear": 1883,
+      "death": "1968",
+      "deathYear": 1968,
+      "spouseIds": ["marlowe-george-1879"],
+      "events": [],
+      "sourceIds": ["00-sample-harbor-map"]
+    },
+    {
+      "id": "marlowe-hugh-1851",
+      "name": "Hugh Marlowe",
+      "given": "Hugh",
+      "surname": "Marlowe",
+      "sex": "M",
+      "birth": "1851",
+      "birthYear": 1851,
+      "death": "1926",
+      "deathYear": 1926,
+      "story": "[Sample data] Dock carpenter who settled in Duluth in the 1870s.",
+      "events": [],
+      "sourceIds": ["00-sample-harbor-map"]
+    },
+    {
+      "id": "oakridge-martin-1884",
+      "name": "Martin Oakridge",
+      "given": "Martin",
+      "surname": "Oakridge",
+      "sex": "M",
+      "birth": "1884",
+      "birthYear": 1884,
+      "death": "1961",
+      "deathYear": 1961,
+      "story": "[Sample data] Printer and bookbinder in Columbus, Ohio.",
+      "notes": "[Sample note] Possible parents Frederick and Martha Oakridge are held in leads until an Ohio birth return confirms the match.",
+      "events": [],
+      "sourceIds": ["00-sample-ohio-index"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "00-sample-conv",
+      "title": "Sample family notes (fictional placeholder)",
+      "kind": "other",
+      "repository": "Family conversation",
+      "url": "",
+      "citation": "[Sample data] Fictional family conversation note demonstrating how oral family context is cited.",
+      "accessed": "full"
+    },
+    {
+      "id": "00-sample-1940-census",
+      "title": "1940 US Census, Portland, Maine (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Archive (fictional)",
+      "url": "https://example.com/sample-records/1940-portland",
+      "citation": "[Sample data] Fictional 1940 federal census entry for Walter Linden, Danforth St., Portland, Maine.",
+      "accessed": "full",
+      "excerpt": "Linden, Walter, 36, clerk, marine supply; Astrid, wife, 31, Sweden; Arthur, son, 3, Maine."
+    },
+    {
+      "id": "00-sample-1900-census",
+      "title": "1900 US Census, Portland, Maine (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Archive (fictional)",
+      "url": "https://example.com/sample-records/1900-portland",
+      "citation": "[Sample data] Fictional 1900 census sheet for Thomas and Mary Linden, Portland, Maine.",
+      "accessed": "full",
+      "excerpt": "Linden, Thomas, head, b. 1871, ship carpenter; Mary, wife, b. 1875."
+    },
+    {
+      "id": "00-sample-harbor-ledger",
+      "title": "1912 Portland Harbor Shipyard Ledger (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Maritime Collection (fictional)",
+      "url": "https://example.com/sample-records/1912-harbor-ledger",
+      "citation": "[Sample data] Fictional Portland Waterfront Ledger, Nov 1912, p. 42, Thomas Linden, master shipwright.",
+      "accessed": "full",
+      "excerpt": "Nov 14, 1912 — Schooner framing closed out through heavy fog; T. Linden, master shipwright."
+    },
+    {
+      "id": "00-sample-harbor-photo",
+      "title": "Arthur Linden at Portland Pier (fictional sample)",
+      "kind": "other",
+      "repository": "Sample Family Album (fictional)",
+      "url": "",
+      "citation": "[Sample data] Fictional illustration representing a family portrait on the Portland waterfront, c. 1962.",
+      "accessed": "full"
+    },
+    {
+      "id": "00-sample-manifest",
+      "title": "1926 Boston Passenger Manifest (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Port Records (fictional)",
+      "url": "https://example.com/sample-records/1926-boston-manifest",
+      "citation": "[Sample data] Fictional Boston Arrival Manifest, 12 Sep 1926, line 14: Astrid Lindholm, 18, Gothenburg.",
+      "accessed": "full",
+      "excerpt": "Line 14: Lindholm, Astrid, age 18, last residence Gothenburg, Sweden; destination Portland, Maine."
+    },
+    {
+      "id": "00-sample-bath-book",
+      "title": "Shipyards of the Lower Kennebec (fictional sample book)",
+      "kind": "published book",
+      "repository": "Sample Library (fictional)",
+      "url": "https://example.com/sample-records/kennebec-shipyards",
+      "citation": "[Sample data] Fictional 1894 maritime history noting Ezra, Nathaniel, William, and Thomas Linden.",
+      "accessed": "full",
+      "excerpt": "William Linden, son of Nathaniel (formerly of Salem, where his father Ezra worked as a cooper), inspected oak frames in Bath."
+    },
+    {
+      "id": "00-sample-1930-ma",
+      "title": "1930 US Census, Boston, Massachusetts (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Archive (fictional)",
+      "url": "https://example.com/sample-records/1930-boston",
+      "citation": "[Sample data] Fictional 1930 census entry for Samuel, Ann, and Henry Halstead, Boston, Massachusetts.",
+      "accessed": "full",
+      "excerpt": "Halstead, Samuel, 52, England, printer; Ann, 48; Henry, son, 20, electrical apprentice."
+    },
+    {
+      "id": "00-sample-vt-directory",
+      "title": "Burlington Orchard Ledger & Directory (fictional sample)",
+      "kind": "published book",
+      "repository": "Sample Vermont Collection (fictional)",
+      "url": "https://example.com/sample-records/burlington-orchard",
+      "citation": "[Sample data] Fictional 1918 Burlington directory and family orchard ledger kept by Caleb Fernwood.",
+      "accessed": "full",
+      "excerpt": "Oct 1918 — First hard frost Oct 9; forty barrels Northern Spy shipped by rail to Boston."
+    },
+    {
+      "id": "00-sample-1940-nm",
+      "title": "1940 US Census, Santa Fe, New Mexico (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Archive (fictional)",
+      "url": "https://example.com/sample-records/1940-santafe",
+      "citation": "[Sample data] Fictional 1940 census entry for Diego, Carmen, and Mateo Navarro, Santa Fe, New Mexico.",
+      "accessed": "full",
+      "excerpt": "Navarro, Diego, 31, public school shop teacher; Carmen, 27, b. Taos; Mateo, son, 1."
+    },
+    {
+      "id": "00-sample-tinwork-clipping",
+      "title": "1904 Santa Fe Tinwork Shop Notice (fictional sample)",
+      "kind": "newspaper",
+      "repository": "Sample Historic Newspapers (fictional)",
+      "url": "https://example.com/sample-records/1904-tinwork",
+      "citation": "[Sample data] Fictional Santa Fe Weekly Chronicle, 18 Oct 1904, p. 3, notice for Rafael Navarro.",
+      "accessed": "full",
+      "excerpt": "R. Navarro, son of Julian Navarro, has opened a tinwork and copper-mending bench one block east of the plaza."
+    },
+    {
+      "id": "00-sample-mateo-portrait",
+      "title": "Mateo Navarro Sketchbook Portrait (fictional sample)",
+      "kind": "other",
+      "repository": "Sample Family Album (fictional)",
+      "url": "",
+      "citation": "[Sample data] Fictional placeholder portrait of Mateo Navarro, Santa Fe.",
+      "accessed": "full"
+    },
+    {
+      "id": "00-sample-marlowe-obit",
+      "title": "Clara Marlowe Navarro Memorial Notice (fictional sample)",
+      "kind": "obituary",
+      "repository": "Sample Local Paper (fictional)",
+      "url": "https://example.com/sample-records/clara-marlowe-2019",
+      "citation": "[Sample data] Fictional 2019 obituary for Clara Marlowe Navarro, naming parents Edward Marlowe and Helen Oakridge.",
+      "accessed": "full",
+      "excerpt": "Born in Duluth to Edward Marlowe and Helen Oakridge, she served forty years at the Santa Fe public library."
+    },
+    {
+      "id": "00-sample-harbor-map",
+      "title": "1905 Duluth Ship Canal Chart (fictional sample)",
+      "kind": "other",
+      "repository": "Sample Lake Superior Archive (fictional)",
+      "url": "https://example.com/sample-records/1905-duluth-map",
+      "citation": "[Sample data] Fictional 1905 Duluth harbor chart annotated with winter repair slips worked by George Marlowe.",
+      "accessed": "full",
+      "excerpt": "Duluth Ship Canal, Winter 1905 — Boiler repair slips, north pier; G. Marlowe, engineer."
+    },
+    {
+      "id": "00-sample-ohio-index",
+      "title": "Franklin County Marriage Index (fictional sample)",
+      "kind": "record index",
+      "repository": "Sample Ohio Index (fictional)",
+      "url": "https://example.com/sample-records/columbus-index",
+      "citation": "[Sample data] Fictional Ohio marriage index naming Helen Oakridge, daughter of Martin Oakridge, Columbus.",
+      "accessed": "search excerpt",
+      "excerpt": "Oakridge, Helen, b. 1915 Columbus, dau. of Martin Oakridge."
+    },
+    {
+      "id": "00-sample-sweden-parish",
+      "title": "Gothenburg Parish Extract, 1908 (fictional sample)",
+      "kind": "original record",
+      "repository": "Sample Nordic Digital Archive (fictional)",
+      "url": "https://example.com/sample-records/gothenburg-1908",
+      "citation": "[Sample data] Fictional parish birth extract for Astrid, daughter of Sven Lindholm and Elsa Holmberg.",
+      "accessed": "full",
+      "excerpt": "1908 — Astrid, parents Sven Lindholm (machinist) and Elsa Holmberg, Gothenburg."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "00-sample-1900-census",
+      "title": "1900 Census Sheet — Thomas Linden (Sample)",
+      "kind": "census",
+      "date": "Jun 1900",
+      "year": 1900,
+      "file": "artifacts/00-sample/00-sample-1900-census.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "[Sample data] Generated fictional census page demonstrating highlight zoom and the Everything tab.",
+      "personIds": ["linden-thomas-1871", "briarwood-mary-1875"],
+      "sourceId": "00-sample-1900-census",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person",
+      "tier": "everything",
+      "highlights": [
+        { "label": "Thomas Linden, ship carpenter", "x": 0.08, "y": 0.42, "w": 0.84, "h": 0.14 }
+      ],
+      "transcript": "SAMPLE RECORD (FICTIONAL)\nPortland, Maine — June 1900\nLine 12: Linden, Thomas | Head | b. 1871 | Ship carpenter\nLine 13: Linden, Mary   | Wife | b. 1875 | Keeping house"
+    },
+    {
+      "id": "00-sample-harbor-ledger",
+      "title": "Portland Harbor Shipyard Ledger (Sample)",
+      "kind": "book page",
+      "date": "Nov 1912",
+      "year": 1912,
+      "file": "artifacts/00-sample/00-sample-harbor-ledger.jpg",
+      "width": 1200,
+      "height": 850,
+      "description": "[Sample data] Generated fictional shipyard ledger page naming Thomas Linden as master shipwright.",
+      "personIds": ["linden-thomas-1871"],
+      "sourceId": "00-sample-harbor-ledger",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person",
+      "highlights": [
+        { "label": "T. Linden, master shipwright", "x": 0.1, "y": 0.5, "w": 0.78, "h": 0.16 }
+      ],
+      "transcript": "SAMPLE LEDGER (FICTIONAL)\nPortland Waterfront — Nov 14, 1912\nSchooner framing closed out through heavy fog.\nSigned: T. Linden, Master Shipwright."
+    },
+    {
+      "id": "00-sample-manifest",
+      "title": "Boston Passenger Manifest — Astrid Lindholm (Sample)",
+      "kind": "vital record",
+      "date": "12 Sep 1926",
+      "year": 1926,
+      "file": "artifacts/00-sample/00-sample-manifest.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "[Sample data] Generated fictional passenger manifest showing Astrid Lindholm arriving from Gothenburg.",
+      "personIds": ["lindholm-astrid-1908"],
+      "sourceId": "00-sample-manifest",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person",
+      "highlights": [
+        { "label": "Line 14: Astrid Lindholm", "x": 0.08, "y": 0.48, "w": 0.84, "h": 0.15 }
+      ],
+      "transcript": "SAMPLE MANIFEST (FICTIONAL)\nPort of Boston — 12 Sep 1926\nLine 14: Lindholm, Astrid | 18 | Gothenburg, Sweden -> Portland, Maine"
+    },
+    {
+      "id": "00-sample-tinwork-clipping",
+      "title": "Santa Fe Tinwork Shop Notice (Sample)",
+      "kind": "newspaper",
+      "date": "18 Oct 1904",
+      "year": 1904,
+      "file": "artifacts/00-sample/00-sample-tinwork-clipping.jpg",
+      "width": 1000,
+      "height": 800,
+      "description": "[Sample data] Generated fictional 1904 newspaper clipping announcing Rafael Navarro’s tinwork bench.",
+      "personIds": ["navarro-rafael-1877", "navarro-julian-1847"],
+      "sourceId": "00-sample-tinwork-clipping",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person",
+      "transcript": "SAMPLE NEWSPAPER CLIPPING (FICTIONAL)\nSanta Fe Weekly Chronicle — Oct 18, 1904\nR. Navarro, son of Julian Navarro, has opened a tinwork and copper-mending bench one block east of the plaza."
+    },
+    {
+      "id": "00-sample-harbor-map",
+      "title": "Duluth Ship Canal Chart (Sample)",
+      "kind": "map",
+      "date": "1905",
+      "year": 1905,
+      "file": "artifacts/00-sample/00-sample-harbor-map.jpg",
+      "width": 1200,
+      "height": 850,
+      "description": "[Sample data] Generated fictional harbor chart showing Lake Superior winter repair slips.",
+      "personIds": ["marlowe-george-1879"],
+      "sourceId": "00-sample-harbor-map",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "context"
+    },
+    {
+      "id": "00-sample-harbor-photo",
+      "title": "Arthur Linden Portrait Placeholder (Sample)",
+      "kind": "photo",
+      "date": "c. 1962",
+      "year": 1962,
+      "file": "artifacts/00-sample/00-sample-harbor-photo.jpg",
+      "width": 900,
+      "height": 900,
+      "description": "[Sample data] Generated placeholder portrait card for Arthur Linden.",
+      "personIds": ["linden-arthur-1936"],
+      "sourceId": "00-sample-harbor-photo",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person"
+    },
+    {
+      "id": "00-sample-mateo-portrait",
+      "title": "Mateo Navarro Portrait Placeholder (Sample)",
+      "kind": "photo",
+      "date": "c. 1968",
+      "year": 1968,
+      "file": "artifacts/00-sample/00-sample-mateo-portrait.jpg",
+      "width": 900,
+      "height": 900,
+      "description": "[Sample data] Generated placeholder portrait card for Mateo Navarro.",
+      "personIds": ["navarro-mateo-1939"],
+      "sourceId": "00-sample-mateo-portrait",
+      "rights": "Generated fictional sample image (CC0 / template asset)",
+      "about": "person"
+    }
+  ],
+  "leads": [
+    {
+      "personId": "fernwood-caleb-1882",
+      "claim": "Was Silas Fernwood the father of Caleb Fernwood?",
+      "why": "[Sample lead] A Burlington directory lists Silas Fernwood on the same orchard road in 1885, but no birth certificate connects them.",
+      "nextStep": "Check Vermont vital record indexes for Burlington around 1882.",
+      "maybe": {
+        "father": "Silas Fernwood",
+        "because": "[Sample lead] An 1885 Burlington directory puts Silas Fernwood on the same road as Caleb’s orchard, though no birth record confirms they were father and son."
+      }
+    },
+    {
+      "personId": "oakridge-martin-1884",
+      "claim": "Were Frederick and Martha Oakridge the parents of Martin Oakridge?",
+      "why": "[Sample lead] A Franklin County index lists a Martin born in 1884 to Frederick and Martha Oakridge, but two Oakridge families lived in Columbus.",
+      "nextStep": "Compare 1900 census households in Columbus to rule out the other family.",
+      "maybe": {
+        "father": "Frederick Oakridge",
+        "mother": "Martha Oakridge",
+        "because": "[Sample lead] An 1884 county index names Frederick and Martha Oakridge, though a second Oakridge household in Columbus hasn’t been ruled out yet."
+      }
+    }
+  ]
+}

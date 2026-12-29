@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "command": "node \"$(git rev-parse --show-toplevel)/.rulesync/hooks/check.ts\"",
+        "timeout": 60
+      }
+    ]
+  }
+}

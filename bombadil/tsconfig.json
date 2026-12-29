@@ -1,0 +1,6 @@
+{
+  // The spec needs this folder's own packages, which Vercel never installs, so it is checked apart from the site.
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "types": [], "paths": {} },
+  "include": ["specification.ts"]
+}

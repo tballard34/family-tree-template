@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/dyoshikawa/rulesync/releases/latest/download/config-schema.json",
+  // Codex and Cursor both read AGENTS.md.
+  "targets": {
+    "claudecode": ["rules", "hooks"],
+    "codexcli": ["hooks"],
+    "agentsmd": ["rules"],
+  },
+  "delete": true,
+}

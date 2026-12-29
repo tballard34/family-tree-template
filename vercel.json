@@ -1,0 +1,68 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "pnpm run build && mv dist/index.html dist/linden.html && cp dist/linden.html dist/404.html",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/:as(\\w+)?/summary/story-:story([\\w-]+)",
+      "destination": "/story-:story.html"
+    },
+    { "source": "/:as(t\\d+)/:page*", "destination": "/:as.html" },
+    { "source": "/ruth/:page*", "destination": "/halstead.html" },
+    { "source": "/:as(elena|mateo)/:page*", "destination": "/navarro.html" },
+    { "source": "/clara/:page*", "destination": "/marlowe.html" },
+    { "source": "/((?!.*\\.).*)", "destination": "/linden.html" }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(artifacts|thumbs|films|stories)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(icon\\.svg|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|og(?:-[a-z]+)?\\.png|site\\.webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-Vn5tIE5BWSjGM4nxPK8+oh4Xc3ok6yxiCjIo9aUm8yQ=' 'sha256-emQph5R9zgXMX/w5Kz0Ql/PKFWkWLVFQc0Zl7RRydjc='; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
