@@ -37,7 +37,7 @@ export const familyConfig: FamilyConfig = {
   rootId: "linden-sam",
   familySurname: "Linden",
   siteTitle: "The Linden Family",
-  siteUrl: "https://example.com",
+  siteUrl: "https://family-tree-template.vercel.app",
   analyticsHost: "",
   contactName: "the family archivist",
   demoPasswordHint: "Sample data password: sample-family",

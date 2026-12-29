@@ -2,6 +2,8 @@
 
 A sourced, phone-first static family tree site: a fan chart of ancestors, a navigable family tree of relatives, an artifact gallery with record highlight zoom, a timeline, an interactive map, written stories with footnotes, and open family questions. Every fact links to its source.
 
+**Live demo (fictional sample family):** https://family-tree-template.vercel.app _(try unlocking close relatives with `sample-family`)_
+
 > **Sample data notice:** This repository ships with **fictional temporary sample data** (the invented Linden, Halstead, Navarro, and Marlowe families) so you can run, explore, and test every feature right away. None of the sample people, records, places, or images represent real individuals. **Make your copy of this repository private before adding real family data, conversations, or a real family password.**
 
 ## Features
